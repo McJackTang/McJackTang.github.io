@@ -327,6 +327,59 @@ Zeyu Wang, Ruotong Yu, Xiangyang Wang, Jiexin Ding, **Jiankai Tang**, Jun Fang, 
 
 #### CONFERENCE PUBLICATIONS
 <!-- --------------------------------------------------------------------------------------------------------------- -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS</div><img src='../images/physdrive.png' alt="PhysDrive overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## PhysDrive: A Multimodal Remote Physiological Measurement Dataset for In-vehicle Driver Monitoring
+
+Jiyao Wang, Xiao Yang, Qingyong Hu, **Jiankai Tang**, Can Liu, Dengbo He, Yuntao Wang, Yingcong Chen, Kaishun Wu.
+
+*NeurIPS 2025, Datasets and Benchmarks Track*
+
+[Paper](https://arxiv.org/abs/2507.19172) | [GitHub](https://github.com/WJULYW/PhysDrive-Dataset)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">BSN</div><img src='../images/personal-care.png' alt="Personal care monitoring overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Non-Contact Health Monitoring During Daily Personal Care Routines
+
+Xulin Ma, **Jiankai Tang**, Zhang Jiang, Songqin Cheng, Yuanchun Shi, Dong Li, Xin Liu, Daniel McDuff, Xiaojing Liu, Yuntao Wang.
+
+*IEEE BSN 2025*
+
+[Paper](https://arxiv.org/abs/2506.09718) | [GitHub](https://github.com/McJackTang/FusionVitals)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI EA</div><img src='../images/lie-to-me.jpeg' alt="Lie to Me overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Lie to Me: Investigating Remote Deception Detection through rPPG and LLM Analysis
+
+Yiru Zhang, Mingyu Zhang, Zhigang Ni, Yu Gan, **Jiankai Tang**, Pin Tao, Yuntao Wang.
+
+*CHI Extended Abstracts 2026*
+
+[Paper](https://doi.org/10.1145/3772363.3798519)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI EA</div><img src='../images/healthring.webp' alt="Related smart-ring illustration from HealthRing" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+## Demonstrating Adaptive Cardio-Respiratory Biofeedback Training using a Smart Ring
+
+Ruotong Yu, Lily Sheng, Xintong Wu, **Jiankai Tang**, Yuntao Wang, Yuanchun Shi.
+
+*CHI Extended Abstracts 2026*
+
+[Paper](https://doi.org/10.1145/3772363.3799155)
+
+Illustration: related HealthRing research.
+
+</div></div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">UbiComp 2025</div><img src='../images/Ubicomp-OpenRing.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
