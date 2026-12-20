@@ -89,7 +89,7 @@ redirect_from:
 
 
 # 📝 Publications 
-#### RECENT WORK (2026)
+#### PREPRINTS
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='../images/openzilo-overview.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -108,7 +108,7 @@ arXiv preprint, 2026.
 
 
 
-PPG as a Bridge: Cross-Device Authentication for Smart Wearables with Photoplethysmography. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies.
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='../images/combodied-overview.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -124,14 +124,118 @@ arXiv preprint, 2026.
 
 </div>
 </div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='../images/me-rppg.png' alt="ME-rPPG overview" width="100%"></div></div><div class='paper-box-text' markdown="1">
 
-M³PD Dataset: Enabling Dual-view Photoplethysmography on Smartphones in Lab and Clinical Settings. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies.
+## Memory-efficient Low-latency Remote Photoplethysmography through Temporal-Spatial State Space Duality
 
-HealthRing: Physiology Dataset for Health Sensing on Rings. Scientific Data.
+Kegang Wang, **Jiankai Tang**, Yuxuan Fan, Jiatong Ji, Yuanchun Shi, Yuntao Wang.
+
+*arXiv preprint, 2025*
+
+[Paper](https://arxiv.org/abs/2504.01774) | [Project](https://health-hci-group.github.io/ME-rPPG-demo/)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='../images/camera-spo2.png' alt="Camera blood oxygen measurement" width="100%"></div></div><div class='paper-box-text' markdown="1">
+
+## Camera Measurement of Blood Oxygen Saturation
+
+**Jiankai Tang**, Xin Liu, Daniel McDuff, Zhang Jiang, Hongming Hu, Luxi Zhou, Nodoka Nagao, Haruta Suzuki, Yuki Nagahama, Wei Li, Linhong Ji, Yuanchun Shi, Izumi Nishidate, Yuntao Wang.
+
+*arXiv preprint, 2025*
+
+[Paper](https://arxiv.org/abs/2503.01699)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='../images/temporal-normalization.png' alt="Temporal normalization module" width="100%"></div></div><div class='paper-box-text' markdown="1">
+
+## A Plug-and-Play Temporal Normalization Module for Robust Remote Photoplethysmography
+
+Kegang Wang, **Jiankai Tang**, Yantao Wei, Mingxuan Liu, Xin Liu, Yuntao Wang.
+
+*arXiv preprint, 2024*
+
+[Paper](https://arxiv.org/abs/2411.15283)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='../images/ppg-auth.jpg' alt="PPG authentication in daily scenarios" width="100%"></div></div><div class='paper-box-text' markdown="1">
+
+## Exploring Reliable PPG Authentication on Smartwatches in Daily Scenarios
+
+**Jiankai Tang**, Jiacheng Liu, Renling Tong, Kai Zhu, Zhe Li, Xin Yi, Junliang Xing, Yuanchun Shi, Yuntao Wang.
+
+*arXiv preprint, 2025*
+
+[Paper](https://arxiv.org/abs/2503.23930)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='../images/facephys-state.png' alt="FacePhys overview" width="100%"></div></div><div class='paper-box-text' markdown="1">
+
+## FacePhys: State of the Heart Learning
+
+**Jiankai Tang**, Kegang Wang, Yuntao Wang, Xin Liu, Yuxuan Fan, Jiatong Ji, Yuanchun Shi, Daniel McDuff.
+
+*arXiv preprint, 2025*
+
+[Paper](https://arxiv.org/abs/2512.06275)
+
+</div></div>
+
 
 See my [Google Scholar profile](https://scholar.google.com/citations?user=_jENFHIAAAAJ) for the full publication list.
 
 #### JOURNAL PUBLICATIONS
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Scientific Data</div><img src='../images/healthring.webp' alt="HealthRing dataset" width="100%"></div></div><div class='paper-box-text' markdown="1">
+
+## HealthRing: Physiology Dataset for Health Sensing on Rings
+
+**Jiankai Tang**, Kegang Wang, Yingke Ding, Jiatong Ji, Yi Wang, Zeyu Wang, Xiyuxing Zhang, Ping Chen, Nan Gao, Yuanchun Shi, Yuntao Wang.
+
+*Scientific Data 13, 1547, 2026*
+
+[Paper](https://www.nature.com/articles/s41597-026-07289-x) | [GitHub](https://github.com/thuhci/RingTool)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IMWUT</div><img src='../images/m3pd.png' alt="M3PD dataset" width="100%"></div></div><div class='paper-box-text' markdown="1">
+
+## M3PD Dataset: Enabling Dual-view Photoplethysmography on Smartphones in Lab and Clinical Settings
+
+**Jiankai Tang**, Tao Zhang, Jia Li, Yiru Zhang, Mingyu Zhang, Kegang Wang, Yuming Hao, Bolin Wang, Haiyang Li, Xingyao Wang, Yuanchun Shi, Yuntao Wang, Sichong Qian.
+
+*Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), 2026*
+
+[Paper](https://doi.org/10.1145/3810228) | [Preprint](https://arxiv.org/abs/2511.02349) | [GitHub](https://github.com/Health-HCI-Group/F3Mamba)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IMWUT</div><img src='../images/ppg-bridge.png' alt="PPG as a Bridge" width="100%"></div></div><div class='paper-box-text' markdown="1">
+
+## PPG as a Bridge: Cross-Device Authentication for Smart Wearables with Photoplethysmography
+
+Jiacheng Liu, **Jiankai Tang**, Guangye Zhao, Ruichen Gui, Songqin Cheng, Taiting Lu, Jian Liu, Weiqiang Wang, Mahanth Gowda, Yuanchun Shi, Yuntao Wang.
+
+*Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), 2026*
+
+[Preprint](https://arxiv.org/abs/2602.08972)
+
+</div></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Science Advances</div><img src='../images/eyelectronics.jpg' alt="Eyelectronics" width="100%"></div></div><div class='paper-box-text' markdown="1">
+
+## One-stop strabismus digital diagnosis via AI-integrated skin-like and wearable Eyelectronics
+
+Yong Yang, Xin Liu, **Jiankai Tang**, Hengyi Guo, Jinsong Zhang, Yuntao Wang, Yonghong Jiao, Yinhao Chen, Xue Feng.
+
+*Science Advances 12(5), eaeb7242, 2026*
+
+[Paper](https://doi.org/10.1126/sciadv.aeb7242)
+
+</div></div>
 
 
   
