@@ -3,15 +3,13 @@ name: Get Citation Data
 on: 
  page_build: 
  workflow_dispatch:
- push:
-  branches: [fix-scholar-stats]
  schedule:
   - cron:  '0 8 * * *'
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 10
     steps:
     - uses: actions/checkout@v2
     - name: Install Reqs
