@@ -16,7 +16,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-- I am an AI researcher at Tsinghua University and CEO of [FacePhys](https://facephys.com). My research brings together human-computer interaction (HCI) and foundation models with remote physiological sensing and pervasive computing, connecting human-centered AI with real-world health applications. I am a member of the [Pervasive HCI Group](https://pi.cs.tsinghua.edu.cn/) and have conducted research across the [Department of Computer Science and Technology](https://www.cs.tsinghua.edu.cn/csen/), [Global Innovation Exchange](https://gix.uw.edu/), [Future Lab](https://thfl.tsinghua.edu.cn/en/), and [School of Vehicle and Mobility](http://www.svm.tsinghua.edu.cn/). Previously, I was a large-model researcher at Zhipu AI and an intern at ANT Group, bringing industry experience to my research and entrepreneurship.
+- I am an AI researcher at Tsinghua University and CEO of [FacePhys](https://facephys.com). My research brings together human-computer interaction (HCI) and foundation models with remote physiological sensing and pervasive computing, connecting human-centered AI with real-world health applications. I am a member of the [Pervasive HCI Group](https://pi.cs.tsinghua.edu.cn/) and have conducted research across the [Department of Computer Science and Technology](https://www.cs.tsinghua.edu.cn/csen/), [Global Innovation Exchange](https://gix.uw.edu/), [Future Lab](https://thfl.tsinghua.edu.cn/en/), and [School of Vehicle and Mobility](http://www.svm.tsinghua.edu.cn/). Previously, I was an LLM researcher at Zhipu AI and ANT Group, bringing industry experience to my research and entrepreneurship.
 
 - 🛩 My research interests include `Human-Computer Interaction (HCI)`, `Foundation Models`, `Remote Physiological Sensing`, and `Pervasive Computing`.
  
@@ -31,7 +31,7 @@ redirect_from:
 
 <details>
   <summary>中文简介</summary>
-唐建凯是一名 AI 研究员与 FacePhys 首席执行官（CEO），研究聚焦人机交互（HCI）与基础模型的结合，并探索远程生理感知等技术。他曾在智谱 AI 担任大模型研究员，致力于将研究成果转化为健康科技的实际应用。作为清华大学学生辅导员，北京市学生研究员。唐健凯围绕普适健康计算，研究智能手机和可穿戴设备的端智能健康计算，解决跨环境、跨人群的泛化能力差和运动噪声大等难题。通过建模人体可见光下心血管颜色时序变化，提出基于RGB摄像头的视频生理感知计算方法，优化端侧算法高效推理架构，创新低功耗、高性能、强泛化的端智能感知计算技术，服务健康医疗等高影响力应用领域。唐健凯作为负责人曾主持国家级大创项目一项，北京市自然科学基金项目一项并获评优秀（Top 5），参与国家级及省部级项目近10项。曾在SCI期刊或CCF-A会议等有影响力期刊/会议发表论文30+篇，包括Science Advances、NeurIPS、ACL、IMWUT、CHI、Neural Networks等，其中第一作者（含共一）10篇,谷歌学术引用1500+次。唐健凯提出的基于视频的远程心率监测方法性能接近医疗级设备，荣获UbiComp Openwearable最佳论文奖、首届全国泛在智能感知技术创新应用大赛一等奖和第九届全国大学生生物医学工程创新设计竞赛一等奖。
+唐健凯是一名前沿 AI 研究员，FacePhys 首席执行官（CEO），研究聚焦人机交互（HCI）与基础模型的结合，并探索远程生理感知等技术。他曾在智谱 AI 担任大模型研究员，致力于将研究成果转化为健康科技的实际应用。作为清华大学学生辅导员，北京市学生研究员。唐健凯围绕普适健康计算，研究智能手机和可穿戴设备的端智能健康计算，解决跨环境、跨人群的泛化能力差和运动噪声大等难题。通过建模人体可见光下心血管颜色时序变化，提出基于RGB摄像头的视频生理感知计算方法，优化端侧算法高效推理架构，创新低功耗、高性能、强泛化的端智能感知计算技术，服务健康医疗等高影响力应用领域。唐健凯作为负责人曾主持国家级大创项目一项，北京市自然科学基金项目一项并获评优秀（Top 5），参与国家级及省部级项目近10项。曾在SCI期刊或CCF-A会议等有影响力期刊/会议发表论文30+篇，包括Science Advances、NeurIPS、ACL、IMWUT、CHI、Neural Networks等，其中第一作者（含共一）10篇,谷歌学术引用3000+次。唐健凯提出的基于视频的远程心率监测方法性能接近医疗级设备，荣获UbiComp Openwearable最佳论文奖、首届全国泛在智能感知技术创新应用大赛一等奖和第九届全国大学生生物医学工程创新设计竞赛一等奖。
 <!--   教育背景：清华大学新雅书院本科（专业：智能工程与创意设计），工学学士，艺术学学士，清华大学计算机系研究生。 -->
 </details>
 
@@ -46,9 +46,7 @@ redirect_from:
 
 **2026.11:** 🎉🎉 I joined an Ant Group panel on health AI and hardware as FacePhys CEO, alongside Afu's video health checks. [FacePhys news](https://facephys.com/news)
 
-**2026:** 🎉🎉 Recent research includes [OpenZilo: An Open Smart-Ring Platform for Human-Centric Sensing and Interaction with Robots](https://arxiv.org/abs/2611.03410), PPG as a Bridge, Combodied agents, M³PD Dataset and HealthRing. See my Google Scholar profile for the full publication list.
-
-**2026.08:** 🎉🎉 Our preprint [ComBodied Agents: a New Paradigm of Human-Centric Agentic AI](https://arxiv.org/abs/2608.10915) was released on arXiv.
+**2026.08:** 🎉🎉 Our preprint [ComBodied Agents: a New Paradigm of Human-Centric Agentic AI](https://arxiv.org/abs/2608.10915) was released.
 
 **2026.06:** 🎉🎉 Our paper [HealthRing: Physiology Dataset for Health Sensing on Rings](https://www.nature.com/articles/s41597-026-07289-x) was published in **Scientific Data**.
 
