@@ -38,7 +38,7 @@ redirect_from:
 
 
 # 🔥 News
-**BSN:** 🎉🎉 I delivered a keynote at BSN.
+**IEEE BHI 2026:** 🎉🎉 I delivered a keynote at IEEE BHI 2026.
 
 **2026.11:** 🎉🎉 [FacePhys V2.1](https://facephys.com/news/9) improves heart-rate accuracy during movement, returns a first reading in five seconds and supports 457 concurrent requests.
 
@@ -172,17 +172,6 @@ Kegang Wang, **Jiankai Tang**, Yantao Wei, Mingxuan Liu, Xin Liu, Yuntao Wang.
 
 </div></div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='../images/facephys-state.png' alt="FacePhys overview" width="100%"></div></div><div class='paper-box-text' markdown="1">
-
-## FacePhys: State of the Heart Learning
-
-**Jiankai Tang**, Kegang Wang, Yuntao Wang, Xin Liu, Yuxuan Fan, Jiatong Ji, Yuanchun Shi, Daniel McDuff.
-
-*arXiv preprint, 2025*
-
-[Paper](https://arxiv.org/abs/2512.06275)
-
-</div></div>
 
 
 See my [Google Scholar profile](https://scholar.google.com/citations?user=_jENFHIAAAAJ) for the full publication list.
@@ -327,6 +316,18 @@ Zeyu Wang, Ruotong Yu, Xiangyang Wang, Jiexin Ding, **Jiankai Tang**, Jun Fang, 
 
 #### CONFERENCE PUBLICATIONS
 <!-- --------------------------------------------------------------------------------------------------------------- -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS</div><img src='../images/facephys-state.png' alt="FacePhys overview" width="100%"></div></div><div class='paper-box-text' markdown="1">
+
+## FacePhys: State of the Heart Learning
+
+**Jiankai Tang**, Kegang Wang, Yuntao Wang, Xin Liu, Yuxuan Fan, Jiatong Ji, Yuanchun Shi, Daniel McDuff.
+
+*NeurIPS 2026*
+
+[Paper](https://arxiv.org/abs/2512.06275)
+
+</div></div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS</div><img src='../images/physdrive.png' alt="PhysDrive overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
