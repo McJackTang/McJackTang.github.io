@@ -16,6 +16,8 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
+- I am an **AI Researcher** and CEO of [FacePhys](https://facephys.com).
+
 -  I am an HCI+Health researcher at Tsinghua University🎓. I am now a member of [Pervasive HCI Group](https://pi.cs.tsinghua.edu.cn/), advised by [Prof. Yuanchun Shi](https://scholar.google.com/citations?user=TZm3-pwAAAAJ&hl=zh-CN), [A/Prof. Yuntao Wang](https://scholar.google.com/citations?user=kHpwoAUAAAAJ&hl=zh-CN), and [Prof. Yingqing Xu](https://scholar.google.com/citations?hl=zh-CN&user=zSiDAt4AAAAJ). I have done research in the [Department of Computer Science and Technology](https://www.cs.tsinghua.edu.cn/csen/), [Global Innovation Exchange](https://gix.uw.edu/), [Future Lab](https://thfl.tsinghua.edu.cn/en/), and [School of Vehicle and Mobility](http://www.svm.tsinghua.edu.cn/). I was a researcher at Tsinghua-Toyota AI Center and an intern at ANT Group. I enjoy working with academia and industry.
 
 - 🔭 My research interests include `Remote Physiological Sensing`, `Pervasive Computing`, `Human-Computer Interaction (HCI)`.
@@ -31,13 +33,23 @@ redirect_from:
 
 <details>
   <summary>中文简介</summary>
-  唐健凯，清华大学学生辅导员，北京市学生研究员。唐健凯围绕普适健康计算，研究智能手机和可穿戴设备的端智能健康计算，解决跨环境、跨人群的泛化能力差和运动噪声大等难题。通过建模人体可见光下心血管颜色时序变化，提出基于RGB摄像头的视频生理感知计算方法，优化端侧算法高效推理架构，创新低功耗、高性能、强泛化的端智能感知计算技术，服务健康医疗等高影响力应用领域。唐健凯作为负责人曾主持国家级大创项目一项，北京市自然科学基金项目一项并获评优秀（Top 5），参与国家级及省部级项目近10项。曾在SCI期刊或CCF-A会议等有影响力期刊/会议发表论文30+篇，包括Science Advances、NeurIPS、ACL、IMWUT、CHI、Neural Networks等，其中第一作者（含共一）10篇,谷歌学术引用1500+次。唐健凯提出的基于视频的远程心率监测方法性能接近医疗级设备，荣获UbiComp Openwearable最佳论文奖、首届全国泛在智能感知技术创新应用大赛一等奖和第九届全国大学生生物医学工程创新设计竞赛一等奖。
+AI 研究员，FacePhys 首席执行官（CEO）。  唐健凯，清华大学学生辅导员，北京市学生研究员。唐健凯围绕普适健康计算，研究智能手机和可穿戴设备的端智能健康计算，解决跨环境、跨人群的泛化能力差和运动噪声大等难题。通过建模人体可见光下心血管颜色时序变化，提出基于RGB摄像头的视频生理感知计算方法，优化端侧算法高效推理架构，创新低功耗、高性能、强泛化的端智能感知计算技术，服务健康医疗等高影响力应用领域。唐健凯作为负责人曾主持国家级大创项目一项，北京市自然科学基金项目一项并获评优秀（Top 5），参与国家级及省部级项目近10项。曾在SCI期刊或CCF-A会议等有影响力期刊/会议发表论文30+篇，包括Science Advances、NeurIPS、ACL、IMWUT、CHI、Neural Networks等，其中第一作者（含共一）10篇,谷歌学术引用1500+次。唐健凯提出的基于视频的远程心率监测方法性能接近医疗级设备，荣获UbiComp Openwearable最佳论文奖、首届全国泛在智能感知技术创新应用大赛一等奖和第九届全国大学生生物医学工程创新设计竞赛一等奖。
 <!--   教育背景：清华大学新雅书院本科（专业：智能工程与创意设计），工学学士，艺术学学士，清华大学计算机系研究生。 -->
 </details>
 
 
 
 # 🔥 News
+**BSN:** 🎉🎉 I delivered a keynote at BSN.
+
+**2026.11:** 🎉🎉 [FacePhys V2.1](https://facephys.com/news/9) improves heart-rate accuracy during movement, returns a first reading in five seconds and supports 457 concurrent requests.
+
+**2026.11:** 🎉🎉 A Mercedes-Benz technical team visited FacePhys to explore in-cabin sensing for drivers and passengers. [FacePhys news](https://facephys.com/news)
+
+**2026.11:** 🎉🎉 I joined an Ant Group panel on health AI and hardware as FacePhys CEO, alongside Afu's video health checks. [FacePhys news](https://facephys.com/news)
+
+**2026:** 🎉🎉 Recent research includes [OpenZilo: An Open Smart-Ring Platform for Human-Centric Sensing and Interaction with Robots](https://arxiv.org/abs/2611.03410), PPG as a Bridge, Combodied agents, M³PD Dataset and HealthRing. See my Google Scholar profile for the full publication list.
+
 **2025.12:** 🎉🎉 Our paper **One-stop Strabismus Digital Diagnosis via AI-integrated Skin-like and Wearable "Eyelectronics'** has been accepted by **Science Advances**
 
 **2025.12:** 🎉🎉 [FacePhys](https://facephys.com) got reported by official media of [Tsinghua University (清华大学)](https://mp.weixin.qq.com/s/hml_B_KuFxiaWiE6vHSoGA)
@@ -79,6 +91,20 @@ redirect_from:
 
 
 # 📝 Publications 
+#### RECENT WORK (2026)
+
+[OpenZilo: An Open Smart-Ring Platform for Human-Centric Sensing and Interaction with Robots](https://arxiv.org/abs/2611.03410). arXiv preprint.
+
+PPG as a Bridge: Cross-Device Authentication for Smart Wearables with Photoplethysmography. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies.
+
+[Combodied agents: a new paradigm of human-centric agentic AI](https://arxiv.org/abs/2608.10915). arXiv preprint.
+
+M³PD Dataset: Enabling Dual-view Photoplethysmography on Smartphones in Lab and Clinical Settings. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies.
+
+HealthRing: Physiology Dataset for Health Sensing on Rings. Scientific Data.
+
+See my [Google Scholar profile](https://scholar.google.com/citations?user=_jENFHIAAAAJ) for the full publication list.
+
 #### JOURNAL PUBLICATIONS
 
 
