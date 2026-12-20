@@ -38,7 +38,7 @@ redirect_from:
 
 
 # 🔥 News
-**2026.12:** 🎉🎉 As CEO of FacePhys, I delivered a keynote at IEEE BHI 2026: [Non-contact physiological monitoring and cardiovascular disease diagnosis based on facial video](https://bhi.embs.org/2026/program/standardization-for-the-convergence-of-medicine-and-engineering-enabling-trustworthy-healthcare-innovation/).
+**2026.12:** 🎉🎉 As CEO of FacePhys, I gave an invited talk at IEEE BHI 2026: [Non-contact physiological monitoring and cardiovascular disease diagnosis based on facial video](https://bhi.embs.org/2026/program/standardization-for-the-convergence-of-medicine-and-engineering-enabling-trustworthy-healthcare-innovation/).
 
 **2026.11:** 🎉🎉 [FacePhys V2.1](https://facephys.com/news/9) improves heart-rate accuracy during movement, returns a first reading in five seconds and supports 457 concurrent requests.
 
