@@ -16,9 +16,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-- I am an **AI Researcher** and CEO of [FacePhys](https://facephys.com).
-
--  I am an HCI+Health researcher at Tsinghua University🎓. I am now a member of [Pervasive HCI Group](https://pi.cs.tsinghua.edu.cn/), advised by [Prof. Yuanchun Shi](https://scholar.google.com/citations?user=TZm3-pwAAAAJ&hl=zh-CN), [A/Prof. Yuntao Wang](https://scholar.google.com/citations?user=kHpwoAUAAAAJ&hl=zh-CN), and [Prof. Yingqing Xu](https://scholar.google.com/citations?hl=zh-CN&user=zSiDAt4AAAAJ). I have done research in the [Department of Computer Science and Technology](https://www.cs.tsinghua.edu.cn/csen/), [Global Innovation Exchange](https://gix.uw.edu/), [Future Lab](https://thfl.tsinghua.edu.cn/en/), and [School of Vehicle and Mobility](http://www.svm.tsinghua.edu.cn/). I was a researcher at Tsinghua-Toyota AI Center and an intern at ANT Group. I enjoy working with academia and industry.
+- I am an AI researcher working at the intersection of HCI and health at Tsinghua University and CEO of [FacePhys](https://facephys.com). My work connects remote physiological sensing and human-computer interaction with real-world health applications, bridging research and entrepreneurship.  I am now a member of [Pervasive HCI Group](https://pi.cs.tsinghua.edu.cn/), advised by [Prof. Yuanchun Shi](https://scholar.google.com/citations?user=TZm3-pwAAAAJ&hl=zh-CN), [A/Prof. Yuntao Wang](https://scholar.google.com/citations?user=kHpwoAUAAAAJ&hl=zh-CN), and [Prof. Yingqing Xu](https://scholar.google.com/citations?hl=zh-CN&user=zSiDAt4AAAAJ). I have done research in the [Department of Computer Science and Technology](https://www.cs.tsinghua.edu.cn/csen/), [Global Innovation Exchange](https://gix.uw.edu/), [Future Lab](https://thfl.tsinghua.edu.cn/en/), and [School of Vehicle and Mobility](http://www.svm.tsinghua.edu.cn/). I was a researcher at Tsinghua-Toyota AI Center and an intern at ANT Group. I enjoy working with academia and industry.
 
 - 🔭 My research interests include `Remote Physiological Sensing`, `Pervasive Computing`, `Human-Computer Interaction (HCI)`.
  
@@ -33,7 +31,7 @@ redirect_from:
 
 <details>
   <summary>中文简介</summary>
-AI 研究员，FacePhys 首席执行官（CEO）。  唐健凯，清华大学学生辅导员，北京市学生研究员。唐健凯围绕普适健康计算，研究智能手机和可穿戴设备的端智能健康计算，解决跨环境、跨人群的泛化能力差和运动噪声大等难题。通过建模人体可见光下心血管颜色时序变化，提出基于RGB摄像头的视频生理感知计算方法，优化端侧算法高效推理架构，创新低功耗、高性能、强泛化的端智能感知计算技术，服务健康医疗等高影响力应用领域。唐健凯作为负责人曾主持国家级大创项目一项，北京市自然科学基金项目一项并获评优秀（Top 5），参与国家级及省部级项目近10项。曾在SCI期刊或CCF-A会议等有影响力期刊/会议发表论文30+篇，包括Science Advances、NeurIPS、ACL、IMWUT、CHI、Neural Networks等，其中第一作者（含共一）10篇,谷歌学术引用1500+次。唐健凯提出的基于视频的远程心率监测方法性能接近医疗级设备，荣获UbiComp Openwearable最佳论文奖、首届全国泛在智能感知技术创新应用大赛一等奖和第九届全国大学生生物医学工程创新设计竞赛一等奖。
+唐建凯是一名 AI 研究员与 FacePhys 首席执行官（CEO），专注于远程生理感知与人机交互，致力于将研究成果转化为健康科技的实际应用。作为清华大学学生辅导员，北京市学生研究员。唐健凯围绕普适健康计算，研究智能手机和可穿戴设备的端智能健康计算，解决跨环境、跨人群的泛化能力差和运动噪声大等难题。通过建模人体可见光下心血管颜色时序变化，提出基于RGB摄像头的视频生理感知计算方法，优化端侧算法高效推理架构，创新低功耗、高性能、强泛化的端智能感知计算技术，服务健康医疗等高影响力应用领域。唐健凯作为负责人曾主持国家级大创项目一项，北京市自然科学基金项目一项并获评优秀（Top 5），参与国家级及省部级项目近10项。曾在SCI期刊或CCF-A会议等有影响力期刊/会议发表论文30+篇，包括Science Advances、NeurIPS、ACL、IMWUT、CHI、Neural Networks等，其中第一作者（含共一）10篇,谷歌学术引用1500+次。唐健凯提出的基于视频的远程心率监测方法性能接近医疗级设备，荣获UbiComp Openwearable最佳论文奖、首届全国泛在智能感知技术创新应用大赛一等奖和第九届全国大学生生物医学工程创新设计竞赛一等奖。
 <!--   教育背景：清华大学新雅书院本科（专业：智能工程与创意设计），工学学士，艺术学学士，清华大学计算机系研究生。 -->
 </details>
 
@@ -93,11 +91,39 @@ AI 研究员，FacePhys 首席执行官（CEO）。  唐健凯，清华大学学
 # 📝 Publications 
 #### RECENT WORK (2026)
 
-[OpenZilo: An Open Smart-Ring Platform for Human-Centric Sensing and Interaction with Robots](https://arxiv.org/abs/2611.03410). arXiv preprint.
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='../images/openzilo-overview.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+<!-- --------------------------------------------------------------------------------------------------------------- -->
+
+## [OpenZilo: An Open Smart-Ring Platform for Human-Centric Sensing and Interaction with Robots](https://arxiv.org/abs/2611.03410)
+
+Qianggang Ding, Xingyao Wang, Rui Feng, Chi Qin, Weijian Lin, Lizhi Ding, **Jiankai Tang**, Yuntao Wang, Xiangke Liu, Bang Liu
+
+arXiv preprint, 2026.
+
+[Paper](https://arxiv.org/abs/2611.03410)
+
+</div>
+</div>
+
+
 
 PPG as a Bridge: Cross-Device Authentication for Smart Wearables with Photoplethysmography. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies.
 
-[Combodied agents: a new paradigm of human-centric agentic AI](https://arxiv.org/abs/2608.10915). arXiv preprint.
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='../images/combodied-overview.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+<!-- --------------------------------------------------------------------------------------------------------------- -->
+
+## [ComBodied agents: a new paradigm of human-centric agentic AI](https://arxiv.org/abs/2608.10915)
+
+Qianggang Ding, Xingyao Wang, Rui Feng, Zhibin Wang, Feixiang Yao, Kelong Mao, Hao Sun, Zhiyao Luo, **Jiankai Tang**, Lei Li, Jiadong Guo, Minheng Ni, Weicong Lin, Chenxi Yang, Hongxiang Gao, Zhenghua Chen, Yang Bai, Min Wu, Jun Cheng, Huazhu Fu, Dacheng Tao, Bang Liu
+
+arXiv preprint, 2026.
+
+[Paper](https://arxiv.org/abs/2608.10915)
+
+</div>
+</div>
 
 M³PD Dataset: Enabling Dual-view Photoplethysmography on Smartphones in Lab and Clinical Settings. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies.
 
