@@ -3,8 +3,6 @@ name: Get Citation Data
 on: 
  page_build: 
  workflow_dispatch:
- push:
-  branches: [fix-scholar-stats]
  schedule:
   - cron:  '0 8 * * *'
 
